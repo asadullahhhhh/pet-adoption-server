@@ -14,16 +14,15 @@ Backend API for the Pet Adoption Platform built using **Node.js**, **Express.js*
 ## Technologies Used
 - Node.js
 - Express.js
-- MongoDB (with native driver or Mongoose)
-- JSON Web Tokens (JWT)
+- MongoDB 
+- JSON Web Tokens 
 - dotenv for environment variables
-- express-validator (for request validation)
 
 ## Getting Started
 
 ### Prerequisites
 - Node.js installed
-- MongoDB instance (local or cloud)
+- MongoDB instance 
 - `.env` file with necessary environment variables (see below)
 
 ### Installation
